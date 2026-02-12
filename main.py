@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-OpenxAV Antivirus - Main Entry Point
+OpenxAV Antivirus - Main Entry Point 
 """
 
 import sys
@@ -102,4 +102,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
 
